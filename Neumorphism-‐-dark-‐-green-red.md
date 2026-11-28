@@ -1,4 +1,4 @@
-``css
+```css
 
 html{min-height:100%!important;background:#30110d!important;scrollbar-color:#643933 #30110d!important;color-scheme:dark!important}
 body{background:transparent!important;color:#c7ece5!important;font-family:"Andale Mono", AndaleMono, Monaco, Menlo, Consolas, "DejaVu Sans Mono", "Courier New", monospace!important;font-size:15px!important;line-height:1.5!important;accent-color:#47d0bd!important}
