@@ -1,3 +1,5 @@
+```css
+
 html{--cc-veil:rgba(248,229,219,.15)!important;--cc-glass:rgba(255,247,242,.2)!important;--cc-glass-read:rgba(255,247,242,.63)!important;--cc-glow:rgba(255,237,234,.7)!important;--cc-glow-soft:rgba(255,237,234,.24)!important;--cc-text:#5a170c!important;--cc-text2:#6d2d21!important;--cc-text3:#703327!important;--cc-read:#571409!important;--cc-accent:#cb3814!important;--cc-accent-glow:rgba(203,56,20,.42)!important;min-height:100%!important;background:#f8e5db!important;scrollbar-color:#d4b8a9 #fae9e0!important;color-scheme:light!important}
 body{background:transparent!important;color:var(--cc-text)!important;font-family:"Andale Mono", AndaleMono, Monaco, Menlo, Consolas, "DejaVu Sans Mono", "Courier New", monospace!important;font-size:15px!important;line-height:1.5!important;accent-color:var(--cc-accent)!important}
 html,body{overflow-x:hidden!important;max-width:100%!important}
@@ -1071,8 +1073,8 @@ body{font-kerning:normal!important}
 
 /* Tangerine: picture settings */
 html {
-  --cc-veil: rgba(248, 229, 219, 0.2) !important;     /* tint over the picture behind everything, first three numbers are the rgb (color) last number is the percentage of transparency (0.15=15% and so on) */
-  --cc-glass: rgba(255, 247, 242, 0.3) !important;     /* glass panels */
+  --cc-veil: rgba(248, 229, 219, 0.15) !important;     /* tint over the picture behind everything, first three numbers are the rgb (color) last number is the percentage of transparency (0.15=15% and so on) */
+  --cc-glass: rgba(255, 247, 242, 0.2) !important;     /* glass panels */
   --cc-glass-read: rgba(255, 247, 242, 0.63) !important; /* glass behind the text of a work */
   --cc-glow: rgba(255, 237, 234, 0.7) !important;      /* light in the top-left corner, strongest part */
   --cc-glow-soft: rgba(255, 237, 234, 0.24) !important; /* light in the top-left corner, where it fades */
