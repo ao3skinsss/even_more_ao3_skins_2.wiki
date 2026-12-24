@@ -2,9 +2,9 @@
 
 html{background:#000;color-scheme:dark;scrollbar-color:#666 #000}
 body,body.javascript{background:#000;color:#ccc;font-family:"Hoefler Text","Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;font-size:14px;line-height:1.6}
-#outer.wrapper{float:none;display:flow-root;position:relative;z-index:0;right:0;width:100%;overflow-x:hidden;background-color:#000;background-image:url("https://i.imgur.com/OCzSb5f.png");background-size:634px 211px;background-position:top center;background-repeat:repeat;color:#ccc;font-size:15px;line-height:1.6}
+#outer.wrapper{float:none;display:flow-root;position:relative;z-index:0;right:0;width:100%;overflow-x:hidden;background-color:#000;background-image:url("https://i.imgur.com/D6U4hr5.gif");background-size:634px 211px;background-position:top center;background-repeat:repeat;color:#ccc;font-size:15px;line-height:1.6}
 #outer.wrapper{overflow-x:clip}
-#outer.wrapper::after,#outer #greeting::after,#outer #header .primary::after,#outer #header .menu::after,#outer #header #small_login::after,#outer form.filters fieldset::after,#modal::after{content:"";opacity:.6;position:absolute;z-index:50;top:0;right:auto;bottom:0;left:0;display:block;visibility:visible;clear:none;float:none;width:0;height:auto;margin:0;padding:0;background:none;border:1px solid rgba(0,0,0,0);border-image:url("https://i.imgur.com/oGU9mZ0.png") 4 fill repeat;border-image-width:2.6px;border-image-outset:0 100vw 0 0}
+#outer.wrapper::after,#outer #greeting::after,#outer #header .primary::after,#outer #header .menu::after,#outer #header #small_login::after,#outer form.filters fieldset::after,#modal::after{content:"";position:absolute;z-index:50;top:0;right:auto;bottom:0;left:0;display:block;visibility:visible;clear:none;float:none;width:0;height:auto;margin:0;padding:0;background:none;border:1px solid rgba(0,0,0,0);border-image:url("https://i.imgur.com/NX6TAc9.png") 4 fill repeat;border-image-width:2.6px;border-image-outset:0 100vw 0 0}
 #outer #header .menu::after,#outer #header #small_login::after{border-image-outset:0 218px 0 0}
 a,a:link,a:visited,a:visited:hover{color:#fff;border-bottom:0;text-decoration:none}
 a:hover,a:focus{color:#fff}
@@ -22,8 +22,8 @@ kbd{padding:1px 5px;background:#262626}
 #javascript-warning{position:relative;z-index:60;padding:6px 12px;background:#000;color:#ccc;text-align:center}
 #outer #header{position:relative;z-index:55;margin:0;padding:24px 0 0;background:#000;font-size:15px}
 #outer #header h1.heading{position:relative;float:none;display:block;width:auto;height:95.94vw;max-height:468px;margin:0;padding:0}
-#outer #header h1.heading::before{content:"";position:absolute;top:0;left:0;width:100%;height:85.4701%;background-image:url("https://i.pinimg.com/originals/bd/33/6d/bd336d413430e8b3aa6cc235ed1a1895.gif");background-size:auto 100%;background-position:50% 0;background-repeat:no-repeat}
-#outer #header h1.heading::after{content:"";position:absolute;top:0;left:0;width:100%;height:100%;background-image:url("https://i.imgur.com/5SK2MQM.gif"),url("https://i.imgur.com/lyC1DLj.gif"),url("https://i.imgur.com/EaWy7Go.png");background-size:auto 18%,auto 100%,auto 100%;background-position:12% 1%,50% 0,50% 0;background-repeat:no-repeat,repeat-x,repeat-x}
+#outer #header h1.heading::before{content:"";position:absolute;top:0;left:50%;width:auto;aspect-ratio:1 / 1;height:85.4701%;transform:translateX(-50%);background-image:url("https://i.pinimg.com/originals/bd/33/6d/bd336d413430e8b3aa6cc235ed1a1895.gif");background-size:auto 100%;background-position:50% 0;background-repeat:no-repeat}
+#outer #header h1.heading::after{content:"";position:absolute;top:0;left:0;width:100%;height:100%;background-image:url("https://i.imgur.com/5SK2MQM.gif"),url("https://i.imgur.com/gkUQmaH.gif"),url("https://i.imgur.com/vl7UumH.gif");background-size:auto 18%,auto 73.8462%,auto 100%;background-position:12% 1%,50% 0,50% 0;background-repeat:no-repeat,repeat-x,repeat-x}
 #outer #header h1.heading a{position:absolute;z-index:3;top:77%;left:50%;display:flex;justify-content:center;width:94vw;max-width:500px;background:none;font-size:0;line-height:0;transform:translateX(-50%)}
 #outer #header h1.heading a::before,#outer #header h1.heading a::after{content:"";flex:0 0 52.4%;aspect-ratio:486 / 120;background-image:url("https://i.imgur.com/aLgh9ts.png");background-size:100% 200%;background-position:0 0;background-repeat:no-repeat}
 #outer #header h1.heading a::after{flex:0 0 47.6%;aspect-ratio:441 / 120;background-size:110.2% 200%;background-position:0 100%}
@@ -76,11 +76,14 @@ kbd{padding:1px 5px;background:#262626}
 #outer #small_login ul.footnote a{display:inline-block;min-height:0;padding:3px 0;background:none;border:0;color:#ccc;font-size:14px;text-decoration:underline;text-underline-offset:3px}
 #outer #header h2.collections{margin:0;padding:11px 5% 18px;background-color:#000;border:0;color:#fff;font-size:21px;line-height:1.2;text-align:center;text-shadow:0 0 10px #000,0 0 4px #000}
 #outer #inner{position:relative;z-index:auto;display:flex;flex-wrap:wrap;align-items:flex-start;column-gap:14px;width:auto;max-width:1044px;margin:0 auto;padding:28px 0 104px}
-#inner:has(>#main.home)::before,#inner:has(>#main.works-index)::before,#inner:has(>#main.works-search ol.work.index)::before,#inner:has(>#main.works-collected)::before{content:"";position:absolute;z-index:-5;top:28px;bottom:0;left:50%;width:1429px;margin-left:-714px;background-image:url("https://i.imgur.com/jbwDxHd.gif"),url("https://i.imgur.com/jbwDxHd.gif");background-size:311px 733px,311px 733px;background-position:0 0,100% 0;background-repeat:repeat-y,repeat-y}
 #inner::after{content:"";position:absolute;z-index:-6;top:0;left:50%;width:100vw;height:138px;margin-left:-50vw;background-image:linear-gradient(#000,rgba(0,0,0,0))}
+#inner:has(>#main.home)::before,#inner:has(>#main.works-index)::before,#inner:has(>#main.works-search ol.work.index)::before,#inner:has(>#main.works-collected)::before,#inner:has(>#main.home)::after,#inner:has(>#main.works-index)::after,#inner:has(>#main.works-search ol.work.index)::after,#inner:has(>#main.works-collected)::after{content:"";position:absolute;z-index:-5;top:28px;bottom:0;left:50%;width:311px;height:auto;margin-left:-714px;background-image:url("https://i.imgur.com/0Y9U0fH.gif");background-size:311px 733px;background-position:0 0;background-repeat:repeat-y}
+#inner:has(>#main.home)::after,#inner:has(>#main.works-index)::after,#inner:has(>#main.works-search ol.work.index)::after,#inner:has(>#main.works-collected)::after{margin-left:404px}
+#outer.wrapper:has(>#inner>#main.home)::before,#outer.wrapper:has(>#inner>#main.works-index)::before,#outer.wrapper:has(>#inner>#main.works-search ol.work.index)::before,#outer.wrapper:has(>#inner>#main.works-collected)::before{content:"";position:absolute;z-index:-6;top:0;left:0;display:block;box-sizing:content-box;visibility:visible;clear:none;width:100vw;height:auto;aspect-ratio:100 / 95.94;max-height:468px;padding:0 0 245px;font-size:0;background-color:rgba(0,0,0,0);background-image:linear-gradient(0deg,rgba(0,0,0,0),#000 138px)}
+#outer.wrapper:has(>#inner>#main):has(>.announcement)::before{padding-bottom:335px}
 #outer #main{position:relative;z-index:auto;flex:1 1 557px;align-self:stretch;display:flow-root;float:none;box-sizing:border-box;width:auto;min-width:0;max-width:1018px;min-height:336px;margin:0 auto;padding:88px 5% 92px;background:none;font-size:15px;line-height:1.6;overflow-wrap:break-word}
 #outer #main.dashboard{flex:999 1 539px;max-width:none;margin:0;padding:84px 5% 92px}
-#main::before{content:"";position:absolute;z-index:-1;top:0;left:50%;width:100%;min-width:640px;aspect-ratio:1240 / 290;transform:translateX(-50%);background-image:url("https://i.imgur.com/HSJMFPn.gif");background-size:100% 100%;background-repeat:no-repeat}
+#main::before{content:"";position:absolute;z-index:-1;top:0;left:50%;width:100%;min-width:640px;aspect-ratio:1240 / 290;transform:translateX(-50%);background-image:url("https://i.imgur.com/9LQDLHO.gif");background-size:100% 100%;background-repeat:no-repeat}
 #outer #main::after{content:"";position:absolute;z-index:-2;top:0;bottom:-122px;left:50%;display:block;visibility:visible;width:100%;min-width:640px;height:auto;box-sizing:border-box;margin:23.1% 0 0;padding:0;transform:translateX(-50%);background-color:rgba(0,0,0,0);background-image:url("https://i.imgur.com/CLUJcou.png");background-size:100% auto;background-position:center top;background-repeat:repeat-y;border:0}
 #main>.clear{clear:both}
 #main:has(#workskin)::before{position:relative;top:auto;width:111.12%;min-width:690px;aspect-ratio:1240 / 330;margin:0 0 -46px;display:block;background-image:url("https://i.imgur.com/V4kohzQ.gif")}
@@ -125,10 +128,10 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main ol.pagination>li:nth-child(4n+1)>*{background-position:-54px 100%}
 #outer #main ol.pagination>li:nth-child(4n+2)>*{background-position:-88px 100%}
 #outer #main ol.pagination>li:nth-child(4n+3)>*{background-position:-122px 100%}
-#outer #main ol.pagination>li>a::before,#outer #main ol.pagination>li>.current::before{content:"";display:block;width:100%;height:auto;margin:0;aspect-ratio:1 / 2;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:1512.7273% 643.6364%;background-position:87.0013% 61.5385%;background-repeat:no-repeat}
-#outer #main ol.pagination>li>.current::before{background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:1512.7273% 495%;background-position:83.3977% 46.9505%;background-repeat:no-repeat}
+#outer #main ol.pagination>li>a::before,#outer #main ol.pagination>li>.current::before{content:"";display:block;width:100%;height:auto;margin:0;aspect-ratio:1 / 2;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:1512.7273% 643.6364%;background-position:87.0013% 61.5385%;background-repeat:no-repeat}
+#outer #main ol.pagination>li>.current::before{background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:916.3636% 145.4545%;background-position:0% 0%;background-repeat:no-repeat}
 #outer #main .pagination a:hover,#outer #main .pagination a:focus{color:#fff;text-shadow:0 0 12px rgba(255,255,255,.75)}
-#outer #main ol.pagination>li>a:hover::before,#outer #main ol.pagination>li>a:focus::before{background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:1512.7273% 495%;background-position:83.3977% 46.9505%;background-repeat:no-repeat}
+#outer #main ol.pagination>li>a:hover::before,#outer #main ol.pagination>li>a:focus::before{background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:916.3636% 145.4545%;background-position:0% 0%;background-repeat:no-repeat}
 #outer #main .pagination .current{color:#fff;font-size:17px;font-weight:bold}
 #outer #main .pagination .disabled,#outer #main .pagination .gap{color:#999}
 #outer #main ol.pagination>li.previous,#outer #main ol.pagination>li.next{width:auto;max-width:none}
@@ -137,22 +140,22 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .index{float:none;width:auto;margin:0}
 #outer #main li.blurb{position:relative;display:flow-root;clear:both;overflow:visible;box-sizing:border-box;margin:0 0 16px;padding:7px 0 22px 9%;background-color:rgba(0,0,0,0);background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:100% 13px;background-position:bottom center;background-repeat:no-repeat;border:0;opacity:1}
 #outer #main li.blurb::after{content:none}
-#main li.blurb::before{content:"";position:absolute;z-index:51;bottom:10px;left:0;width:8%;max-width:67px;aspect-ratio:1 / 2;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:1512.7273% 495%;background-position:83.3977% 46.9505%;background-repeat:no-repeat}
-#main li.blurb:has(.complete-no)::before{background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:1512.7273% 643.6364%;background-position:87.0013% 61.5385%;background-repeat:no-repeat}
+#main li.blurb::before{content:"";position:absolute;z-index:51;bottom:10px;left:0;width:8%;max-width:67px;aspect-ratio:1 / 2;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:916.3636% 145.4545%;background-position:0% 0%;background-repeat:no-repeat}
+#main li.blurb:has(.complete-no)::before{background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:1512.7273% 643.6364%;background-position:87.0013% 61.5385%;background-repeat:no-repeat}
 #outer #main li.blurb .header{position:static;clear:none;float:none;display:flex;flex-wrap:wrap;align-items:center;width:auto;min-height:0;margin:0;border:0}
 #outer #main li.blurb .header .heading{flex:0 0 100%;min-width:0;max-width:100%;margin:0}
 #outer #main li.blurb h4.heading{color:#999;font-size:15px;font-style:italic;line-height:1.4}
 #outer #main li.blurb h4.heading a{color:#fff;overflow-wrap:break-word}
 #outer #main li.blurb h4.heading a:first-of-type{position:relative;z-index:51;display:block;margin-bottom:3px;color:#fff;font-size:25px;font-style:normal;line-height:1.14}
 #outer #main li.blurb h4.heading a:first-of-type:visited{color:#fff}
-#outer #main li.blurb h4.heading a:first-of-type::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;display:block;opacity:.45;background-image:url("https://i.imgur.com/oGU9mZ0.png");background-size:333px 333px;background-repeat:repeat}
+#outer #main li.blurb h4.heading a:first-of-type::after{content:"";position:absolute;top:0;right:0;bottom:0;left:0;display:block;opacity:.75;background-image:url("https://i.imgur.com/NX6TAc9.png");background-size:333px 333px;background-repeat:repeat}
 #outer #main li.blurb h4.heading a:hover{color:#fff;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 #outer #main li.blurb h5.heading{margin:1px 0 0;color:#ccc;font-size:15px;line-height:1.45}
 #outer #main li.blurb h5.heading .landmark{position:absolute}
 #outer #main li.blurb h5.heading a{padding:0;background:none;border:0;color:#ccc}
 #outer #main li.blurb h5.heading a:hover{background:none;color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-shadow:0 0 12px rgba(255,255,255,.7)}
 #outer #main li.blurb .datetime{flex:1 1 auto;position:static;margin:0;color:#999;font-family:inherit;font-size:14px}
-#main h4.heading img[title="Restricted"],#main h2.title img[title="Restricted"]{display:inline-block;box-sizing:border-box;width:22px;height:28px;margin:0 0 0 5px;padding:28px 0 0;background-color:rgba(0,0,0,0);vertical-align:-5px;filter:none;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:320.9157px 273.0869px;background-position:-249.944px -189.7723px;background-repeat:no-repeat}
+#main h4.heading img[title="Restricted"],#main h2.title img[title="Restricted"]{display:inline-block;box-sizing:border-box;width:22px;height:28px;margin:0 0 0 5px;padding:28px 0 0;background-color:rgba(0,0,0,0);vertical-align:-5px;filter:none;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:320.9157px 273.0869px;background-position:-249.944px -189.7723px;background-repeat:no-repeat}
 #outer #main li.blurb ul.required-tags{position:static;flex:1 1 100%;display:flex;flex-wrap:wrap;width:auto;margin:3px 0 0 -4px;padding:0}
 #outer #main .required-tags li{position:static;float:none;display:block;flex:0 1 auto;max-width:100%;width:auto;height:auto;margin:0 13px 1px 0;padding:0}
 #outer #main .required-tags li a{display:block;width:auto;height:auto;min-height:0;padding:0;background:none;border:0;text-decoration:none}
@@ -220,8 +223,8 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .picture .icon,#outer #main .mystery .icon{position:absolute;top:9px;left:0;width:78px;height:101px;margin:0}
 #outer #main .picture .icon a,#outer #main .primary.header .icon a,#outer #main .comment .icon a{display:block;padding:0;background:none;border:0}
 #outer #main .picture .icon img,#outer #main .primary.header .icon img,#outer #main .comment .icon img{position:absolute;z-index:51;top:8.6%;left:0;display:block;width:100%;height:76%;margin:0;border:0;border-radius:0;box-shadow:none}
-#outer #main .picture .icon::after,#outer #main .mystery .icon::after,#outer #main .primary.header .icon::after,#outer #main .comment div.icon::after{content:"";position:absolute;z-index:52;top:0;right:0;bottom:0;left:0;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:770.3704% 505.7143%;background-position:52.2099% 35.9155%;background-repeat:no-repeat}
-#outer #main .skins .icon::before,#outer #main .tagset .icon::before,#outer #main .mystery .icon::before{content:"";position:absolute;z-index:51;top:22%;left:20%;width:60%;aspect-ratio:150 / 190;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:1109.3333% 745.2632%;background-position:97.2259% 60.0326%;background-repeat:no-repeat}
+#outer #main .picture .icon::after,#outer #main .mystery .icon::after,#outer #main .primary.header .icon::after,#outer #main .comment div.icon::after{content:"";position:absolute;z-index:52;top:0;right:0;bottom:0;left:0;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:770.3704% 505.7143%;background-position:52.2099% 35.9155%;background-repeat:no-repeat}
+#outer #main .skins .icon::before,#outer #main .tagset .icon::before,#outer #main .mystery .icon::before{content:"";position:absolute;z-index:51;top:22%;left:20%;width:60%;aspect-ratio:150 / 190;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:1109.3333% 745.2632%;background-position:97.2259% 60.0326%;background-repeat:no-repeat}
 #outer #main li.mystery h4.heading{padding-top:6px;color:#fff;font-size:20px;font-style:normal}
 #outer #main li.picture h4 .name{font-size:14px}
 #outer #main li.picture blockquote.userstuff{max-width:none}
@@ -260,14 +263,14 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .bookmark div.recent{float:none;clear:both;margin:0;padding:0;background:none;border:0}
 #outer #main .bookmark .dynamic{position:static;background:none}
 #outer #main .bookmark p.status{top:-4px;left:0;width:76px;padding:89px 0 0;background-image:none}
-#outer #main .bookmark p.status::before{content:"";position:absolute;z-index:51;top:0;left:5px;width:65.88px;height:87.84px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:609.024px 398.574px;background-position:-543.144px 0;background-repeat:no-repeat}
+#outer #main .bookmark p.status::before{content:"";position:absolute;z-index:51;top:0;left:5px;width:65.88px;height:87.84px;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:368.928px 117.12px;background-position:-65.148px 0;background-repeat:no-repeat}
 #outer #main .bookmark div.user{margin:12px 0 0;padding:18px 0 0;background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:360px 10px;background-position:0 0;background-repeat:no-repeat}
 #outer #main ol.bookmark.index:has(>li.short){display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;column-gap:16px}
 #outer #main ol.bookmark.index:has(>li.short)>li.bookmark{flex:1 1 100%}
 #outer #main li.short{flex:0 1 162px;margin:0 0 15px;padding:0;background-image:none;text-align:center}
-#main li.short::before{content:"";position:relative;z-index:51;top:auto;bottom:auto;left:auto;display:block;max-width:none;margin:0 auto 1.5px;aspect-ratio:auto;width:101.25px;height:135px;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:936px 796.5px;background-position:-794.25px -229.5px;background-repeat:no-repeat}
-#main li.short:nth-child(3n)::before{background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:936px 612.5625px;background-position:-834.75px 0;background-repeat:no-repeat}
-#main li.short:nth-child(3n+1)::before{background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:936px 796.5px;background-position:-105.75px -414px}
+#main li.short::before{content:"";position:relative;z-index:51;top:auto;bottom:auto;left:auto;display:block;max-width:none;margin:0 auto 1.5px;aspect-ratio:auto;width:101.25px;height:135px;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:936px 796.5px;background-position:-794.25px -229.5px;background-repeat:no-repeat}
+#main li.short:nth-child(3n)::before{background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:567px 180px;background-position:-100.125px 0;background-repeat:no-repeat}
+#main li.short:nth-child(3n+1)::before{background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:936px 796.5px;background-position:-105.75px -414px}
 #outer #main li.short .header{display:block;min-height:0;padding:0}
 #outer #main li.short .header h5{margin:0;color:#ccc;font-size:0;line-height:0}
 #outer #main li.short .header h5 a{display:block;color:#fff;font-size:17px;line-height:1.3}
@@ -287,7 +290,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main.filtered>.index,#outer #main.filtered>form.inbox{flex:999 1 304px;padding-right:4%}
 #outer #main.filtered>form.filters{flex:1 1 228px}
 #outer form.filters{position:static;float:none;width:auto;max-width:none;box-sizing:border-box;margin:14px 0 24px;padding:0;color:#ccc;font-size:14px}
-#outer #main form.filters::before{content:"";display:block;width:100%;max-width:400px;aspect-ratio:640 / 235;margin:0 auto -2px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:260% 463.4043%;background-position:0% 47.7752%;background-repeat:no-repeat}
+#outer #main form.filters::before{content:"";display:block;width:100%;max-width:400px;aspect-ratio:640 / 235;margin:0 auto -2px;background-image:url("https://i.imgur.com/mKw3DXC.gif");background-size:100% 272.766%;background-position:0% 100%;background-repeat:no-repeat}
 #outer #main form.filters>fieldset{position:relative;box-sizing:border-box;max-width:400px;margin:0 auto;padding:0 6% 15%;background-color:rgba(0,0,0,0);background-image:url("https://i.imgur.com/hiEeWx4.png"),url("https://i.imgur.com/QXbWVfo.png");background-size:100% auto,100% auto;background-position:center bottom,center top;background-repeat:no-repeat,repeat-y;border:0;border-image:none;box-shadow:none}
 #outer form.filters fieldset::after{left:0}
 #outer .filters legend{float:left;height:auto;width:100%;margin:0;padding:0 0 4px;opacity:1;background:none;border:0;box-shadow:none;color:#fff;font-size:19px;line-height:1.15;text-align:center}
@@ -313,8 +316,8 @@ kbd{padding:1px 5px;background:#262626}
 #outer .filters li label{display:flex;align-items:flex-start;padding:4px 0;color:#ddd;line-height:1.35;cursor:pointer}
 #outer .filters li label:hover{color:#fff;text-shadow:0 0 12px rgba(255,255,255,.7)}
 #outer .filters .indicator{flex:0 0 auto}
-#outer .filters .indicator::before,#outer .filters [type="checkbox"]+.indicator::before,#outer .filters [type="radio"]+.indicator::before{content:"";display:block;box-sizing:border-box;margin:-7px 7px 0 0;padding:0;background-color:rgba(0,0,0,0);border:0;border-radius:0;box-shadow:none;width:18.48px;height:25.2px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:698.88px 457.38px;background-position:-645.12px -104.16px;background-repeat:no-repeat}
-#outer .filters [type="checkbox"]:checked+.indicator::before,#outer .filters [type="radio"]:checked+.indicator::before{content:"";background-color:rgba(0,0,0,0);border:0;box-shadow:none;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:698.88px 457.38px;background-position:-623.28px -104.16px;background-repeat:no-repeat}
+#outer .filters .indicator::before,#outer .filters [type="checkbox"]+.indicator::before,#outer .filters [type="radio"]+.indicator::before{content:"";display:block;box-sizing:border-box;margin:-7px 7px 0 0;padding:0;background-color:rgba(0,0,0,0);border:0;border-radius:0;box-shadow:none;width:18.48px;height:25.2px;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:423.36px 134.4px;background-position:-50.4px -29.4px;background-repeat:no-repeat}
+#outer .filters [type="checkbox"]:checked+.indicator::before,#outer .filters [type="radio"]:checked+.indicator::before{content:"";background-color:rgba(0,0,0,0);border:0;box-shadow:none;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:423.36px 134.4px;background-position:-50.4px 0;background-repeat:no-repeat}
 #outer .filters input:checked+.indicator+span{color:#fff;font-weight:bold}
 #outer .filters .exclude input:checked+.indicator+span{text-decoration:line-through}
 #outer .filters input:focus-visible+.indicator+span{color:#fff;text-decoration:underline;text-underline-offset:3px}
@@ -401,7 +404,7 @@ kbd{padding:1px 5px;background:#262626}
 #main .userstuff h1{font-size:23px}
 #main .userstuff h2{font-size:21px}
 #main .userstuff h3{font-size:19px}
-#outer #main .userstuff hr{width:100%;max-width:339px;height:auto;aspect-ratio:520 / 110;margin:1.4em auto;padding:0;border:0;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:320% 990%;background-position:0% 89.7855%;background-repeat:no-repeat}
+#outer #main .userstuff hr{width:100%;max-width:339px;height:auto;aspect-ratio:520 / 110;margin:1.4em auto;padding:0;border:0;background-image:url("https://i.imgur.com/k1i80LP.gif");background-size:320% 990%;background-position:0% 89.7855%;background-repeat:no-repeat}
 #main .userstuff blockquote{margin:1.2em 0;padding:0 0 0 22px;border:0;font-family:inherit;font-size:inherit;line-height:inherit}
 #main .userstuff li{margin:.4em 0 .4em 1.4em}
 #main .userstuff ul,#main .userstuff ol{margin:0 0 1em;padding:0 0 0 .6em}
@@ -416,8 +419,8 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main #feedback>ul.actions{align-items:flex-end}
 #outer #main:has(#workskin) #feedback{max-width:572px}
 #outer #main #new_kudo{display:block;margin:0 6px;text-align:center}
-#new_kudo::before{content:"";position:relative;z-index:51;display:block;margin:0 auto 4px;width:39.6px;height:79.2px;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:599.04px 509.76px;background-position:-486.72px -264.96px;background-repeat:no-repeat}
-#new_kudo:hover::before,#new_kudo:focus-within::before,#feedback:has(.kudos_notice) #new_kudo::before{background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:599.04px 392.04px;background-position:-466.56px -146.88px;background-repeat:no-repeat}
+#new_kudo::before{content:"";position:relative;z-index:51;display:block;margin:0 auto 4px;width:39.6px;height:79.2px;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:599.04px 509.76px;background-position:-486.72px -264.96px;background-repeat:no-repeat}
+#new_kudo:hover::before,#new_kudo:focus-within::before,#feedback:has(.kudos_notice) #new_kudo::before{background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:362.88px 115.2px;background-position:0 0;background-repeat:no-repeat}
 #outer #main #feedback #kudo_submit{font-size:15px}
 #outer #main p.kudos{min-height:0;margin:11px auto 20px;padding:0;background:none;color:#ccc;font-style:italic;text-align:center}
 #outer #main p.kudos a{color:#fff;text-decoration:none}
@@ -469,9 +472,9 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main #bookmark-form h4.heading{margin:2.5px 0 10px;font-size:18px}
 #outer #main #bookmark-form p.footnote{color:#999;font-size:13px}
 #outer div.dynamic{background:none}
-#outer #main p.kudos::before{content:"";position:relative;z-index:51;display:block;width:100%;max-width:360px;aspect-ratio:640 / 200;margin:0 auto 8px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:260% 544.5%;background-position:63.2812% 45.8943%;background-repeat:no-repeat}
+#outer #main p.kudos::before{content:"";position:relative;z-index:51;display:block;width:100%;max-width:360px;aspect-ratio:640 / 200;margin:0 auto 8px;background-image:url("https://i.imgur.com/k1i80LP.gif");background-size:260% 544.5%;background-position:63.2812% 45.8943%;background-repeat:no-repeat}
 #outer #main .post.comment p:has(>textarea){background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:100% 10px;background-position:0 87px;background-repeat:no-repeat}
-#outer #main .post.comment p:has(>textarea)::before{content:"";position:relative;z-index:51;display:block;width:110px;height:93.08px;margin:-62px 3% 1px auto;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:640% 495%;background-position:74.6439% 74.9137%;background-repeat:no-repeat}
+#outer #main .post.comment p:has(>textarea)::before{content:"";position:relative;z-index:51;display:block;width:110px;height:93.08px;margin:-62px 3% 1px auto;background-image:url("https://i.imgur.com/k1i80LP.gif");background-size:640% 495%;background-position:74.6439% 74.9137%;background-repeat:no-repeat}
 #outer #main .post.comment h4.heading,#outer #main .post.comment p.footnote{margin-right:130px}
 #outer #main .thread li.comment{margin:0 0 16px;padding:6px 14px 5px;border:0 solid rgba(0,0,0,0);border-width:0 0 46px;border-image:url("https://i.imgur.com/pRqFKMV.png") 0 50 110 repeat;border-image-width:0 21px 46px}
 #outer #main .thread li.comment ul.actions{position:relative;top:22px;height:0;margin:0;padding:0 14px;text-shadow:0 0 4px #000,0 0 4px #000}
@@ -496,8 +499,8 @@ kbd{padding:1px 5px;background:#262626}
 #outer select[multiple]{min-height:78px}
 #outer textarea{line-height:1.6;resize:vertical}
 #outer input::placeholder,#outer textarea::placeholder{color:#999;opacity:1}
-#outer input[type="checkbox"],#outer input[type="radio"],#outer #header #small_login input[type="checkbox"]{appearance:none;display:inline-block;box-sizing:border-box;min-height:0;margin:-6px 6px 0 0;padding:0;border:0;box-shadow:none;vertical-align:middle;cursor:pointer;background-color:rgba(0,0,0,0);width:18.48px;height:25.2px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:698.88px 457.38px;background-position:-645.12px -104.16px;background-repeat:no-repeat}
-#outer input[type="checkbox"]:checked,#outer input[type="radio"]:checked,#outer #header #small_login input[type="checkbox"]:checked{background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:698.88px 457.38px;background-position:-623.28px -104.16px;background-repeat:no-repeat}
+#outer input[type="checkbox"],#outer input[type="radio"],#outer #header #small_login input[type="checkbox"]{appearance:none;display:inline-block;box-sizing:border-box;min-height:0;margin:-6px 6px 0 0;padding:0;border:0;box-shadow:none;vertical-align:middle;cursor:pointer;background-color:rgba(0,0,0,0);width:18.48px;height:25.2px;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:423.36px 134.4px;background-position:-50.4px -29.4px;background-repeat:no-repeat}
+#outer input[type="checkbox"]:checked,#outer input[type="radio"]:checked,#outer #header #small_login input[type="checkbox"]:checked{background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:423.36px 134.4px;background-position:-50.4px 0;background-repeat:no-repeat}
 #outer input[type="checkbox"]:hover,#outer input[type="radio"]:hover,#outer input[type="checkbox"]:focus-visible,#outer input[type="radio"]:focus-visible{filter:brightness(1.6)}
 #outer input[type="checkbox"]+label,#outer input[type="radio"]+label{padding:0;line-height:1.5}
 #outer input[type="file"]{color:#ccc;font-size:14px}
@@ -561,7 +564,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .news .primary.header form label{min-height:0}
 #outer #main .news .primary.header ul.actions{align-items:flex-end}
 #outer #dashboard,#outer #dashboard.own{position:relative;flex:1 1 200px;float:none;clear:none;box-sizing:border-box;width:auto;max-width:none;margin:20px 0 9%;padding:0;background:none;border:0;border-radius:0;opacity:1}
-#outer #dashboard::before{content:"";position:relative;z-index:51;display:block;width:100%;max-width:331px;aspect-ratio:640 / 400;margin:0 auto -2px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:260% 272.25%;background-position:0% 0%;background-repeat:no-repeat}
+#outer #dashboard::before{content:"";position:relative;z-index:51;display:block;width:100%;max-width:331px;aspect-ratio:640 / 400;margin:0 auto -2px;background-image:url("https://i.imgur.com/mKw3DXC.gif");background-size:100% 160.25%;background-position:0% 0%;background-repeat:no-repeat}
 #outer #dashboard ul{position:relative;display:flex;flex-wrap:wrap;float:none;box-sizing:border-box;max-width:331px;margin:0 auto;padding:4px 5.5%;background-color:rgba(0,0,0,0);background-image:url("https://i.imgur.com/QXbWVfo.png");background-size:100% auto;background-position:center top;background-repeat:repeat-y;border:0;border-image:none;text-align:left}
 #outer #dashboard ul~ul::before{content:"";flex:0 0 100%;height:9px;margin:-2px 0 3px;background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:100% 7px;background-position:center;background-repeat:no-repeat}
 #outer #dashboard ul:last-of-type{padding-bottom:13%;background-image:url("https://i.imgur.com/hiEeWx4.png"),url("https://i.imgur.com/QXbWVfo.png");background-size:100% auto,100% auto;background-position:center bottom,center top;background-repeat:no-repeat,repeat-y}
@@ -569,7 +572,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #dashboard a,#outer #dashboard span{display:block;height:auto;min-height:0;margin:0;padding:4px 4px;background:none;border:0;background-image:none;box-shadow:none;color:#ddd;font-size:15px;line-height:1.3;text-align:left;white-space:normal}
 #outer #dashboard a:hover,#outer #dashboard a:focus{background:none;color:#fff;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;text-shadow:0 0 14px rgba(255,255,255,.8)}
 #outer #dashboard .current{position:relative;padding-left:22px;background:none;color:#fff;font-weight:bold;text-shadow:0 0 16px rgba(255,255,255,.8)}
-#outer #dashboard .current::before{content:"";position:absolute;z-index:51;top:-1.5px;left:1px;text-shadow:none;width:19.008px;height:25.92px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:718.848px 470.448px;background-position:-641.088px -107.136px;background-repeat:no-repeat}
+#outer #dashboard .current::before{content:"";position:absolute;z-index:51;top:-1.5px;left:1px;text-shadow:none;width:19.008px;height:25.92px;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:435.456px 138.24px;background-position:-51.84px 0;background-repeat:no-repeat}
 #outer #dashboard .secondary{position:static;display:block;max-width:none;padding:0 0 0 10px;border:0;box-shadow:none}
 #outer #dashboard .secondary::before{content:none}
 #outer #dashboard li.pseud .secondary{flex:1 1 100%}
@@ -584,7 +587,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .tag.home>p{max-width:592px;margin:0 auto 14px;text-align:center}
 #outer #main .listbox{display:block;clear:both;overflow:visible;margin:0 0 18px;padding:0;background:none;border:0;box-shadow:none}
 #outer #main .listbox>.heading{display:block;margin:0 0 8px;padding:0;background:none;color:#fff;font-size:20px;line-height:1.25;text-align:center}
-#outer #main .listbox>.heading::before{content:"";position:relative;z-index:51;display:block;width:100%;max-width:487px;aspect-ratio:900 / 60;margin:0 auto 5px;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:184.8889% 2360%;background-position:65.445% 97.0501%;background-repeat:no-repeat}
+#outer #main .listbox>.heading::before{content:"";position:relative;z-index:51;display:block;width:100%;max-width:487px;aspect-ratio:900 / 60;margin:0 auto 5px;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:184.8889% 2360%;background-position:65.445% 97.0501%;background-repeat:no-repeat}
 #outer #main .listbox>.heading a{padding:0;color:#fff}
 #outer #main .listbox .index{margin:0;padding:0;background:none;box-shadow:none}
 #outer #main .listbox .index::after{content:none}
@@ -624,7 +627,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main dl.index dd{margin:0;padding:5px 0 11px;border:0;background-color:rgba(0,0,0,0);background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:100% 8px;background-position:center bottom;background-repeat:no-repeat}
 #outer #main dl.index>dd::after{content:none}
 #outer #main ol.chapter.index{max-width:609px;margin:0 auto;font-size:16px}
-#outer #main ol.chapter.index::before{content:"";position:relative;z-index:51;display:block;width:78%;max-width:204px;aspect-ratio:400 / 360;margin:-14px auto -2px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:416% 302.5%;background-position:51.2658% 0%;background-repeat:no-repeat}
+#outer #main ol.chapter.index::before{content:"";position:relative;z-index:51;display:block;width:78%;max-width:204px;aspect-ratio:400 / 360;margin:-14px auto -2px;background-image:url("https://i.imgur.com/k1i80LP.gif");background-size:416% 302.5%;background-position:51.2658% 0%;background-repeat:no-repeat}
 #outer #main ol.chapter.index li{display:flex;align-items:center;justify-content:space-between;box-sizing:border-box;width:100%;margin:0 auto;padding:3px 4px 5px;border:0 solid rgba(0,0,0,0);border-width:17px 14px 0;border-image:url("https://i.imgur.com/ufGfzfP.png") 34 28 1 fill round;text-shadow:0 0 4px #000,0 0 4px #000,0 0 6px #000}
 #outer #main ol.chapter.index li:nth-child(1){width:76%}
 #outer #main ol.chapter.index li:nth-child(2){width:81%}
@@ -638,7 +641,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main dl.statistics.meta{display:flex;flex-wrap:wrap;justify-content:center;max-width:940px;margin:0 auto 12px;padding:0;background:none;border:0}
 #outer #main dl.statistics.meta dt{position:absolute;width:1px;height:1px;min-width:0;margin:0;padding:0;overflow:hidden;clip:rect(0 0 0 0)}
 #outer #main dl.statistics.meta dd{position:relative;flex:0 0 112px;float:none;box-sizing:border-box;width:112px;height:141px;min-width:0;margin:0;padding:65px 10px 0;background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:315px 15px;background-position:center bottom;background-repeat:no-repeat;color:#fff;font-size:16px;font-weight:bold;font-variant-numeric:lining-nums;line-height:18px;text-align:center;text-shadow:0 0 4px #000,0 0 2px #000,0 0 6px #000}
-#outer #main dl.statistics.meta dd::before{content:"";position:absolute;z-index:-1;top:0;left:0;width:112.5px;height:130.5px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:936px 612.5625px;background-position:-795.375px -229.5px;background-repeat:no-repeat}
+#outer #main dl.statistics.meta dd::before{content:"";position:absolute;z-index:-1;top:0;left:0;width:112.5px;height:130.5px;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:567px 180px;background-position:-207px 0;background-repeat:no-repeat}
 #outer #main dl.statistics.meta dd::after{display:block;visibility:visible;height:auto;padding:0 8px;color:#ddd;font-size:12px;font-weight:normal;line-height:13px}
 #main dl.statistics dd.subscriptions::after{content:"subscriptions"}
 #main dl.statistics dd.user.subscriptions::after{content:"user subscriptions"}
@@ -655,7 +658,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main ul.sorting>li>h4{margin:0;padding:5px 4px;font-size:15px}
 #outer #main ul.statistics.index{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-start;column-gap:18px}
 #outer #main ul.statistics>li.fandom{flex:1 1 236px;max-width:380px;margin:0 0 18px;padding:0;background:none;border:0}
-#main ul.statistics>li.fandom::before{content:"";margin:0 0 -2px;position:relative;z-index:51;display:block;width:100%;aspect-ratio:640 / 235;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:260% 463.4043%;background-position:0% 47.7752%;background-repeat:no-repeat}
+#main ul.statistics>li.fandom::before{content:"";margin:0 0 -2px;position:relative;z-index:51;display:block;width:100%;aspect-ratio:640 / 235;background-image:url("https://i.imgur.com/mKw3DXC.gif");background-size:100% 272.766%;background-position:0% 100%;background-repeat:no-repeat}
 #outer #main ul.statistics>li.fandom>.heading,#outer #main ul.statistics>li.fandom>ul.index{display:block;margin:0;border:0;background-color:rgba(0,0,0,0);background-image:url("https://i.imgur.com/QXbWVfo.png");background-size:100% auto;background-position:center top;background-repeat:repeat-y}
 #outer #main ul.statistics>li.fandom>.heading{padding:0 8% 4px;font-size:18px;line-height:1.2}
 #outer #main ul.statistics>li.fandom>.heading::before{content:none}
@@ -771,7 +774,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .splash .browse ul,#outer #main .splash .favorite ul{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;float:none;padding:4px 0 0}
 #outer #main .splash .browse li,#outer #main .splash .favorite li{flex:0 0 32%;display:flex;float:none;box-sizing:border-box;width:32%;min-width:0;max-width:108px;margin:0 .6% 9px;padding:0}
 #outer #main .splash .browse li a,#outer #main .splash .favorite li a,#outer #main .splash .favorite li:nth-of-type(odd) a{position:relative;display:flex;flex:1 1 100%;align-items:center;justify-content:center;box-sizing:border-box;min-width:0;min-height:142px;padding:34px 14px 21px;background:none;border:0;color:#fff;font-size:12px;line-height:1.24;text-align:center;overflow-wrap:anywhere}
-#outer #main .splash .browse li a::before,#outer #main .splash .favorite li a::before{content:"";position:absolute;z-index:-1;top:0;right:0;bottom:0;left:0;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:800% 520.5882%;background-position:67.3077% 35.6643%;background-repeat:no-repeat}
+#outer #main .splash .browse li a::before,#outer #main .splash .favorite li a::before{content:"";position:absolute;z-index:-1;top:0;right:0;bottom:0;left:0;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:800% 520.5882%;background-position:67.3077% 35.6643%;background-repeat:no-repeat}
 #outer #main .splash .browse li a:hover,#outer #main .splash .favorite li a:hover,#outer #main .splash .browse li a:focus,#outer #main .splash .favorite li a:focus{background:none;color:#fff;text-shadow:0 0 6px #000,0 0 12px rgba(255,255,255,.8)}
 #outer #main .splash .browse li a:hover::before,#outer #main .splash .favorite li a:hover::before,#outer #main .splash .browse li a:focus::before,#outer #main .splash .favorite li a:focus::before{filter:brightness(1.9)}
 #outer #main .splash ul.news.index,#outer #main .splash .news>ul{display:flex;flex-wrap:wrap;column-gap:5%}
@@ -799,7 +802,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .splash .readings h3.heading{position:relative}
 #outer #main .splash .readings p.note{text-align:center}
 #outer #main .readings li.blurb{margin:0 0 4px;padding:2px 4px 12px 34px;background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:100% 9px;border:0}
-#main .readings li.blurb::before,#main .readings li.blurb:has(.complete-no)::before{top:1px;bottom:auto;left:4px;max-width:none;aspect-ratio:auto;width:22px;height:30px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:832px 544.5px;background-position:-742px -124px;background-repeat:no-repeat}
+#main .readings li.blurb::before,#main .readings li.blurb:has(.complete-no)::before{top:1px;bottom:auto;left:4px;max-width:none;aspect-ratio:auto;width:22px;height:30px;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:504px 160px;background-position:-60px 0;background-repeat:no-repeat}
 #outer #main .readings li.blurb h4.heading a:first-of-type{font-size:21px}
 #outer #main .readings li.blurb ul.tags,#outer #main .readings li.blurb dl.stats,#outer #main .readings li.blurb .datetime,#outer #main .readings li.blurb ul.series{display:none}
 #outer #main .readings li.blurb blockquote.userstuff{margin:3px 0 0;font-size:15px}
@@ -808,22 +811,22 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .readings li.blurb div.user ul.actions input[type="submit"]{background:none;border:0;border-image:none;color:#ccc;font-size:13px;text-decoration:underline;text-decoration-color:#777;text-underline-offset:3px}
 #outer #main .readings li.blurb div.user ul.actions input[type="submit"]:hover,#outer #main .readings li.blurb div.user ul.actions input[type="submit"]:focus{color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;text-shadow:0 0 12px rgba(255,255,255,.7)}
 #outer #main ul.abbreviated{display:block}
-#outer #main ul.abbreviated::before{content:"";position:relative;z-index:51;display:block;width:66%;max-width:470px;aspect-ratio:1040 / 200;margin:0 auto 4px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:160% 544.5%;background-position:0% 73.2283%;background-repeat:no-repeat}
+#outer #main ul.abbreviated::before{content:"";position:relative;z-index:51;display:block;width:66%;max-width:470px;aspect-ratio:1040 / 200;margin:0 auto 4px;background-image:url("https://i.imgur.com/k1i80LP.gif");background-size:160% 544.5%;background-position:0% 73.2283%;background-repeat:no-repeat}
 #outer #main ul.abbreviated>li.comment{box-sizing:border-box;max-width:690px;margin:0 auto 12px}
 #outer #main ul.abbreviated>li.comment,#outer #main form.inbox ol.index>li.comment{display:flex;flex-direction:column;justify-content:flex-end;min-height:128px;margin-bottom:12px;padding:7px 0 18px 88px;background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:100% 14px;background-position:center bottom;background-repeat:no-repeat;border:0;text-shadow:0 0 4px #000,0 0 4px #000}
-#outer #main ul.abbreviated>li.comment::before,#outer #main form.inbox ol.index>li.comment::before{content:"";position:absolute;z-index:-1;bottom:5px;left:-28px;width:176.4px;height:134.4px;background-image:url("https://i.imgur.com/Tfls5EZ.gif");background-size:698.88px 457.38px;background-position:-443.52px 0;background-repeat:no-repeat}
-#outer #main form.inbox ol.index>li.comment.read::before{background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:698.88px 594.72px;background-position:0 -171.36px;background-repeat:no-repeat}
+#outer #main ul.abbreviated>li.comment::before,#outer #main form.inbox ol.index>li.comment::before{content:"";position:absolute;z-index:-1;bottom:5px;left:-28px;width:176.4px;height:134.4px;background-image:url("https://i.imgur.com/GOkKKgi.gif");background-size:423.36px 134.4px;background-position:-244.44px 0;background-repeat:no-repeat}
+#outer #main form.inbox ol.index>li.comment.read::before{background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:698.88px 594.72px;background-position:0 -171.36px;background-repeat:no-repeat}
 #outer #main ul.abbreviated>li.comment div.icon,#outer #main form.inbox ol.index>li.comment div.icon{display:none}
 #outer #main ul.abbreviated>li.comment h4.byline,#outer #main form.inbox ol.index>li.comment h4.byline{min-height:0;padding:0}
 #outer #main ul.abbreviated>li.comment ul.actions,#outer #main form.inbox ol.index>li.comment ul.actions{justify-content:flex-start;margin:2.5px -7px 0}
 #outer #main form.inbox ol.index>li.comment.read{color:#999}
 #outer #main form.inbox ol.index>li.comment.read .userstuff,#outer #main form.inbox ol.index>li.comment.read .userstuff p{color:#999}
 #outer .notice,#outer .comment_notice,#outer .kudos_notice,#outer ul.notes,#outer .caution,#outer .error,#outer .comment_error,#outer .kudos_error,#outer .alert.flash,#outer .success{position:relative;clear:none;display:flow-root;box-sizing:border-box;max-width:609px;min-height:67px;margin:0 auto 12px;padding:8px 6px 22px 60px;background-color:rgba(0,0,0,0);background-image:url("https://i.imgur.com/ErC9mnf.png");background-size:100% 10px;background-position:center bottom;background-repeat:no-repeat;border:0;border-radius:0;box-shadow:none;color:#ccc;font-size:15px;line-height:1.55;text-align:left}
-#outer .notice::before,#outer .comment_notice::before,#outer .kudos_notice::before,#outer ul.notes::before,#outer .caution::before,#outer .error::before,#outer .comment_error::before,#outer .kudos_error::before,#outer .alert.flash::before,#outer .success::before{content:"";position:absolute;z-index:51;top:-6px;left:6px;width:47.997px;height:60.7962px;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:532.4467px 453.0917px;background-position:-471.0106px -235.5053px;background-repeat:no-repeat}
+#outer .notice::before,#outer .comment_notice::before,#outer .kudos_notice::before,#outer ul.notes::before,#outer .caution::before,#outer .error::before,#outer .comment_error::before,#outer .kudos_error::before,#outer .alert.flash::before,#outer .success::before{content:"";position:absolute;z-index:51;top:-6px;left:6px;width:47.997px;height:60.7962px;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:532.4467px 453.0917px;background-position:-471.0106px -235.5053px;background-repeat:no-repeat}
 #outer #main>.flash,#outer #main>.notice,#outer #main>.caution,#outer #main>.error{width:90%}
 #outer #main>.flash:empty{display:none}
 #outer .caution{min-height:72px;padding-left:82px;color:#fff}
-#outer .caution::before{top:-4px;left:2.5px;width:72px;height:61.2px;background-image:url("https://i.imgur.com/S9XhRhU.png");background-size:499.2px 424.8px;background-position:0 -295.2px;background-repeat:no-repeat}
+#outer .caution::before{top:-4px;left:2.5px;width:72px;height:61.2px;background-image:url("https://i.imgur.com/K8FkNl2.gif");background-size:499.2px 424.8px;background-position:0 -295.2px;background-repeat:no-repeat}
 #outer .error,#outer .comment_error,#outer .kudos_error,#outer .alert.flash{min-height:62px;padding:8px 6px 22px 60px;color:#fff;font-weight:bold}
 #outer #main .error a,#outer #main .error h4,#outer #main .alert.flash a,#outer #main .comment_error a{color:#fff;margin:0}
 #outer .notice p{margin:0;padding:2px 0}
@@ -906,7 +909,7 @@ kbd{padding:1px 5px;background:#262626}
 #outer #main .splash #reply-to-comment{width:100%}
 #outer #main #reply-to-comment:empty{display:none}
 #outer #footer{position:relative;z-index:3;float:none;clear:both;width:auto;margin:0;padding:0 0 30px;background-color:rgba(0,0,0,0);background-image:url("https://i.imgur.com/OzSiUsF.png"),linear-gradient(rgba(0,0,0,0) 20px,#000 64px);background-size:720px 540px,100% 100%;background-position:center 60px,0 0;background-repeat:repeat,no-repeat;border:0;font-size:15px}
-#outer #footer::before{content:"";position:absolute;z-index:-1;top:-114px;left:50%;width:3250px;height:189px;margin-left:-1625px;background-image:url("https://i.imgur.com/43cMKJr.png"),url("https://i.imgur.com/43cMKJr.png"),url("https://i.imgur.com/43cMKJr.png");background-size:1260px 189px,1260px 189px,1260px 189px;background-repeat:no-repeat;background-position:995px 0,0 0,1990px 0}
+#outer #footer::before{content:"";position:absolute;z-index:-1;top:-114px;left:50%;width:3250px;height:189px;margin-left:-1625px;background-image:url("https://i.imgur.com/3euHH15.gif"),url("https://i.imgur.com/3euHH15.gif"),url("https://i.imgur.com/3euHH15.gif");background-size:1260px 189px,1260px 189px,1260px 189px;background-repeat:no-repeat;background-position:995px 0,0 0,1990px 0}
 #outer #footer::after{content:"";position:absolute;z-index:2;top:-164px;left:50%;display:block;visibility:visible;clear:none;width:80px;height:68px;margin:0 0 0 -136px;background-image:url("https://i.imgur.com/A2bjQnm.gif");background-size:100% 100%;background-repeat:no-repeat}
 #outer #footer ul.navigation{position:relative;display:flex;flex-wrap:wrap;float:none;box-sizing:border-box;width:auto;max-width:948px;margin:0 auto;padding:85px 5% 0;background-image:linear-gradient(rgba(0,0,0,0) 54px,#000 85px);border:0;text-align:left}
 #outer #footer .module{flex:1 1 128px;float:none;width:auto;max-width:none;box-sizing:border-box;margin:0;padding:0 11px 16px 0}
