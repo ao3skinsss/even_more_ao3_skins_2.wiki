@@ -999,9 +999,8 @@ a.action:hover, a.action:focus, a.action:active, .heading a.action:hover, .headi
 ::selection { background-color: #ff8fcb; color: #3d0a2f; }
 textarea::selection, input::selection, #main textarea::selection, #main input::selection, #header input::selection { background-color: #ff8fcb; color: #3d0a2f; }
 #outer form.filters fieldset > legend, #outer form.filters legend { position: absolute; float: left; width: 1px; height: 1px; min-width: 0; margin: 0; padding: 0; overflow: hidden; border: 0; border-image: none; background: none; box-shadow: none; opacity: 0; font-size: 1px; line-height: 1px; }
-#outer form.filters fieldset { position: relative; background-repeat: no-repeat; background-origin: padding-box; background-clip: padding-box; padding-top: 9px; }
-#outer form.filters fieldset:before { content: "Filters"; display: block; width: 116px; margin: 0 auto 8px; padding: 6px 10px 7px; box-sizing: border-box; border: 4px solid transparent; border-radius: 10px; background-color: #fbeef7; background-clip: padding-box; border-image: url(https://i.postimg.cc/gJY7cQp8/holo-21-gold-frame.png) 32 fill round; border-image-width: 12px; text-align: center; font-family: Baskerville,"Libre Baskerville","Hoefler Text",Constantia,Georgia,serif; font-size: 15.5px; font-weight: 700; line-height: 1.2; color: #b80a68; text-shadow: 0 1px 0 #ffffff; }
-#outer form.filters fieldset fieldset:before { content: none; }
+#outer form.filters fieldset { position: relative; background-repeat: no-repeat; background-origin: padding-box; background-clip: padding-box; padding-top: 1px; }
+#outer form.filters fieldset:before { content: none; }
 #kudos p.kudos { padding: 0 20px 16px; line-height: 2; }
 #kudos p.kudos:before { content: ""; display: block; height: 104px; margin: 0 -20px 13px; border-radius: 4px 4px 0 0; background-color: #e8188a; background-image: linear-gradient(180deg,#5a003359 0,#5a003300 30px),url(https://i.postimg.cc/VvvHntdm/holo-72-kudos-garland.png),url(https://i.postimg.cc/k4fp2sXD/holo-69-tufted-satin.png); background-size: 100% 100%,280px 92px,95px 95px; background-position: 0 0,0 0,50% 0; background-repeat: no-repeat,round no-repeat,repeat; box-shadow: 0 1px 0 #ffd98a,0 2px 0 #d99a2a,0 3px 0 #ffeebc,0 6px 7px -2px #8c0f5a66; }
 #kudos p.kudos a:before { content: ""; display: inline-block; width: 15px; height: 15px; margin: 0 3px -3px 2px; background-image: url(https://i.postimg.cc/3Rnck1Jh/holo-55-medals-and-gems.png); background-size: 328.33px 278.33px; background-position: -283.33px -250px; background-repeat: no-repeat; }
@@ -1051,6 +1050,8 @@ li.blurb dl.stats dd.works:before { content: ""; display: inline-block; width: 1
 #header > h2.collections:has(img):before, #header > h2.collections:has(img):after { height: 35px; }
 #header { overflow: visible; overflow-x: visible; }
 #outer { overflow-x: clip; }
+#outer.filtering { overflow-x: visible; }
+#outer.filtering #header { overflow-x: clip; }
 #header .primary > li.dropdown:hover, #header .primary > li.dropdown:focus-within { z-index: 9; }
 #header .primary > li.search { order: -1; position: relative; z-index: 5; flex: 0 1 250px; width: 250px; max-width: 94%; margin: 10px auto 0 4px; }
 #header .primary > li.search:before, #header .primary > li.search:after { content: none; }
